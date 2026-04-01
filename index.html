@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+        main{
+            position: relative;
+            margin: auto;
+            width: 600px;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        main::before{
+            width: 400px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #232323ea;
+            content: '';
+            display: inline-block;
+            margin-top: 100%;
+            box-shadow: 0px -5px 20px 11px #232323ea;
+        }
+        main img{
+            position: absolute;
+            max-width: fit-content;
+            max-height: max-content;
+            display: inline-flex;
+            margin: 0px;
+            padding: 0px;
+        }
+        main .base{
+            margin-top: 80%;
+            width: 80%;
+        }
+        main .fondo{
+            width: 80%;
+        }
+        main .banano{
+            width: 80%;
+        }
+        main .fresas{
+            width: 50%;
+        }
+        main .manzana{
+            width: 40%;
+        }
+        main .sandia{
+            width: 40%;
+        }
+        main > img {
+            transition: .3s ease-in-out;
+        }
+        main:hover > img {
+            transition: .3s ease-in-out;
+        }
+        main:hover > img.base{
+            transform: perspective(300px) rotateX(10deg) scale(1);
+        }
+        main:hover > img.fondo{
+            transform: perspective(200px) rotate(15deg) rotateX(-5deg) scale(.9);
+        }
+        main:hover > img.banano{
+            transform: rotate(-8deg) scale(1.1);
+        }
+        main:hover > img.fresas{
+            transform: translate(100px, 100px) scale(0.6);
+        }
+        main:hover > img.manzana{
+            transform: translate(-100px, 100px) scale(0.6);
+        }
+        main:hover > img.sandia{
+            transform: translate(0px, -100px) scale(0.6);
+        }
+    </style>
+    <main>
+        <img class="base" src="images/base.png" alt="" srcset="">
+        <img class="fondo" src="images/fondo.png" alt="" srcset="">
+        <img class="banano" src="images/banano.png" alt="" srcset="">
+        <img class="sandia" src="images/sandia.png" alt="" srcset="">
+        <img class="fresas" src="images/fresas.png" alt="" srcset="">
+        <img class="manzana" src="images/manzana.png" alt="" srcset="">
+    </main>
+</body>
+</html>
